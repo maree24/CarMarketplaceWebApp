@@ -1,0 +1,27 @@
+<?php
+
+    class Baza {
+
+        private $server = 'localhost';
+        private $user = 'root';
+        private $pass = '';
+        private $db = 'prodaja_automobila';
+
+        private $conn;
+
+        public function __construct() {        
+            try {
+                $this->conn = new PDO("mysql:host=$this->server;dbname=$this->db", $this->user, $this->pass);
+                $this->conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+                $this->conn->setAttribute(PDO::ATTR_DEFAULT_FETCH_MODE, PDO::FETCH_ASSOC);
+            }
+            catch (PDOException $e) {
+                $e->getMessage();
+            }
+        }
+
+        public function getConnection() {
+            return $this->conn;
+        }
+    }
+?>

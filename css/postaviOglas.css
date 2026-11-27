@@ -1,0 +1,86 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: grey;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+}
+
+.logo a {
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+    color: black;
+}
+
+.navigacija {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.navigacija a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+}
+
+.postavi {
+    background-color: #2f80ed;
+    padding: 8px 14px;
+    border-radius: 5px;
+}
+
+.forma-container {
+    width: 400px;
+    margin: 60px auto;
+    background-color: white;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.forma-container h1 {
+    margin-bottom: 25px;
+}
+
+.forma-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.forma-container input {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.forma-container input:focus {
+    border-color: #2f80ed;
+    outline: none;
+}
+
+.forma-container button {
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    background-color: #2f80ed;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.forma-container button:hover {
+    background-color: #1f65c5;
+}

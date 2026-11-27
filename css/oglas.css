@@ -1,0 +1,95 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: grey;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px; 
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.logo a {
+    text-decoration: none;
+    color: black;
+}
+
+.navigacija {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.navigacija a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+}
+
+.navigacija a:hover {
+    opacity: 0.8;
+}
+
+.auth {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+
+.postavi {
+    background-color: #2f80ed;
+    padding: 8px 14px;
+    border-radius: 5px;
+}
+
+.oglas-container {
+    width: 85%;
+    margin: 40px auto;
+    display: flex;
+    gap: 40px;
+}
+
+
+.levo {
+    flex: 2;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.levo img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.info-auto p {
+    margin: 8px 0;
+}
+
+
+.desno {
+    flex: 1;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    height: fit-content;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.info-korisnik p {
+    margin: 10px 0;
+}
